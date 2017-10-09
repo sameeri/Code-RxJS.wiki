@@ -24,3 +24,12 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 * [Observer]()
 * [Iterator]()
 
+
+### Concepts
+
+* Functional Programming
+* Reactive Programming
+* Functional Reactive Programming
+
+
+
