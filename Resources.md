@@ -9,3 +9,13 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 * https://codewords.recurse.com/issues/two/an-introduction-to-reactive-programming
 * https://github.com/conal/talk-2015-essence-and-origins-of-frp
 * https://thinkster.io/tutorials/learn-rxjs-observables/what-is-rxjs
+
+
+### Docs
+
+* http://reactivex.io/intro.html
+* http://reactivex.io/documentation/observable.html
+
+### Books
+
+* https://www.learnrxjs.io/
