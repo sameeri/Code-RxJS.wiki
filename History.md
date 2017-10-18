@@ -7,6 +7,7 @@ Saibaba Vinayakaya namaha! Saraswati devi
 * https://www.hanselman.com/blog/ReactiveExtensionsRxIsNowOpenSource.aspx
 * http://themechanicalbride.blogspot.com/2009/07/introducing-rx-linq-to-events.html
 * https://blogs.msdn.microsoft.com/innov8showcase/2009/10/04/net-rx-framework-asynchronous-development-with-linq-over-events/
+* https://channel9.msdn.com/Tags/linq+to+events
 * https://github.com/blog/1127-github-for-windows
 * https://msdn.microsoft.com/en-us/library/hh242983(v=vs.103).aspx
 * http://futurice.com/blog/reactive-c-number-in-practice
