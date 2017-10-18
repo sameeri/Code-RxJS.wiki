@@ -10,6 +10,9 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 * https://github.com/conal/talk-2015-essence-and-origins-of-frp
 * https://thinkster.io/tutorials/learn-rxjs-observables/what-is-rxjs
 
+### Tutorials
+
+* http://reactivex.io/learnrx/
 
 ### Docs
 
