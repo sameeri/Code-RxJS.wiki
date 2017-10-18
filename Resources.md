@@ -22,3 +22,4 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 ### Books
 
 * https://www.learnrxjs.io/
+* http://www.introtorx.com/content/v1.0.10621.0/01_WhyRx.html
