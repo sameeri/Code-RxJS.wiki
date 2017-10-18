@@ -4,6 +4,7 @@ Saibaba Vinayakaya namaha! Saraswati devi
 
 ### Tracing
 * https://msdn.microsoft.com/en-us/library/bb308959.aspx
+* https://www.hanselman.com/blog/ReactiveExtensionsRxIsNowOpenSource.aspx
 * http://themechanicalbride.blogspot.com/2009/07/introducing-rx-linq-to-events.html
 * https://blogs.msdn.microsoft.com/innov8showcase/2009/10/04/net-rx-framework-asynchronous-development-with-linq-over-events/
 * https://msdn.microsoft.com/en-us/library/hh242983(v=vs.103).aspx
