@@ -26,11 +26,12 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 * http://reactivex.io/intro.html
 * http://reactivex.io/documentation/observable.html
 
-### Books
+### Free Books
 
 * https://www.learnrxjs.io/
 * http://www.introtorx.com/content/v1.0.10621.0/01_WhyRx.html
-
+* https://xgrommx.github.io/rx-book/index.html
+* https://github.com/petroemil/Rx.Book/
 
 ### Visualizations
 
