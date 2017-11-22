@@ -3,6 +3,7 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 ### Articles
 
 * https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
+* https://www.gitbook.com/book/btroncone/learn-rxjs/details
 * http://blog.danlew.net/2017/07/27/an-introduction-to-functional-reactive-programming/
 * https://dzone.com/articles/only-introduction-reactive
 * https://spring.io/blog/2016/06/07/notes-on-reactive-programming-part-i-the-reactive-landscape
