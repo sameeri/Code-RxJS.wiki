@@ -2,6 +2,9 @@ Saibaba Vinayakaya namaha! Saraswati devi
 
 ### Programs
 
+* Values
+* Instructions
+
 #### Data
 
 * Data
@@ -11,6 +14,17 @@ Saibaba Vinayakaya namaha! Saraswati devi
 * Collections
 
 #### Instructions
+
+* What data the program needs
+* Operations on data
+
+#### Nature of Program execution/ Flow of control
+
+* line by line
+* conditions
+* unit of work 
+
+#### The notion of work
 
 * Functions
 * Function Invocation
@@ -38,12 +52,6 @@ Programs depend on
 * The tools that have been chosen to construct the program
 * The abilities/constraints of the tools, and the environment
 * Applying ideas/principles 
-
-### Nature of Program execution/ Flow of control
-
-* line by line
-* conditions
-* unit of work 
 
 ### Results
 
