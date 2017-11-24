@@ -53,6 +53,32 @@ Programs depend on
 * The abilities/constraints of the tools, and the environment
 * Applying ideas/principles 
 
+
+### Lets think Functional, for a second
+
+* Everything is data
+* Data is data, Code is data
+* Functions as data
+* All data has common characteristics
+* We can perform operations on data
+
+#### Ideas
+
+* Values
+* Create new values
+* Side effects, no side effects
+* Minimize side effects
+* Functions with no side effects
+* Functions with side effects
+* Compose programs using simple functions
+* The true nature of a function - Do one thing and do it well
+
+#### More Awesome keywords
+
+* Reusability
+* Composability
+* Generalization
+
 ### Results
 
 * Immediate
@@ -80,38 +106,30 @@ Programs depend on
 
 > An Event oriented system yields in an asynchronous model of execution
 
+### Common Event Oriented Platforms
 
+* The Browser
+* Node
 
-#### Lets think Functional, for a second
+### Composing programs for the platforms
 
-* Everything is data
-* Data is data, Code is data
-* Functions as data
-* All data has common characteristics
-* We can perform operations on data
+* Event Emitters
+* Events
+* Event Handlers (Your common vocabulary - Callbacks)
 
-#### Ideas
+#### Writing/Reading/Thinking about Code
 
-* Values
-* Create new values
-* Side effects, no side effects
-* Minimize side effects
-* Functions with no side effects
-* Functions with side effects
-* Compose programs using simple functions
-* The true nature of a function - Do one thing and do it well
+* Callbacks upon callbacks
+* Camel head/Callback hell
+* Can we create something to model this better?
+* Lets invent a new data construct - Promise
 
-#### More Awesome keywords
-
-* Reusability
-* Composability
-* Generalization
+### Promises
 
 ### Streams
 
 * Input Streams
 * Output Streams
-
 
 ### Reactive Programming
 
@@ -121,4 +139,6 @@ Programs depend on
 * Convert everything to a stream
 * Stream based programming
 
+### Everything is data!!!
 
+* Streams - Event or Data is also data
