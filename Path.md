@@ -75,3 +75,28 @@ Programs depend on
 * Events Handlers
 * Event Emitters
 * Event Source
+
+#### Lets think Functional, for a second
+
+* Everything is data
+* Data is data, Code is data
+* All data has common characteristics
+* We can perform operations on data
+
+#### Ideas
+
+* Values
+* Create new values
+* Side effects, no side effects
+* Minimize side effects
+* Functions with no side effects
+* Functions with side effects
+* Compose programs using simple functions
+* The true nature of a function - Do one thing and do it well
+
+#### More Awesome keywords
+
+* Reusability
+* Composability
+* Generalization
+
