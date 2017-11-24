@@ -71,15 +71,22 @@ Programs depend on
 
 #### Keywords
 
+* Event Oriented Platform
+* Event Oriented Programming
 * Events
 * Events Handlers
 * Event Emitters
-* Event Source
+* Event Sources
+
+> An Event oriented system yields in an asynchronous model of execution
+
+
 
 #### Lets think Functional, for a second
 
 * Everything is data
 * Data is data, Code is data
+* Functions as data
 * All data has common characteristics
 * We can perform operations on data
 
