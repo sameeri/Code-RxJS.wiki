@@ -1,0 +1,40 @@
+Saibaba Vinayakaya namaha! Saraswati devi
+
+### Programs
+
+#### Data
+
+* Data
+* Types of data
+* Composing small data to create structures/objects - Shaping data
+* The concept of 0, 1 or many
+* Collections
+
+#### Instructions
+
+* Functions
+* Function Invocation
+* Returning a value, nothing or a collection of values.
+
+### Kinds of Programs
+
+`Buzz words`
+
+* Procedural
+* Object Oriented
+* Imperative
+* Declarative
+* Functional
+* Event Oriented
+* Distributed
+* Reactive
+
+#### The true nature of a program
+
+Programs depend on 
+
+* The problem we are trying to solve
+* The environment they are going to run in
+* The tools that have been chosen to construct the program
+* The abilities/constraints of the tools, and the environment
+* Applying ideas/principles 
