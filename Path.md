@@ -126,7 +126,17 @@ Programs depend on
 
 ### Promises
 
-### Streams
+* Given an operation that takes time
+* It will succeed
+* It will fail
+* Success yields data
+* Failure yields an error 
+* What to do on success
+* What to do on failure
+
+### The idea of data over time
+
+#### Streams
 
 * Input Streams
 * Output Streams
@@ -142,3 +152,6 @@ Programs depend on
 ### Everything is data!!!
 
 * Streams - Event or Data is also data
+* Can we create a new type to model this nature?
+* How to model such a type and what properties will it have?
+
