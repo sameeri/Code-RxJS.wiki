@@ -107,3 +107,18 @@ Programs depend on
 * Composability
 * Generalization
 
+### Streams
+
+* Input Streams
+* Output Streams
+
+
+### Reactive Programming
+
+* Streams are Awesome
+* There are data streams
+* Can we think of events as as a Stream?
+* Convert everything to a stream
+* Stream based programming
+
+
