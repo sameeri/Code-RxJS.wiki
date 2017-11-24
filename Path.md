@@ -38,3 +38,32 @@ Programs depend on
 * The tools that have been chosen to construct the program
 * The abilities/constraints of the tools, and the environment
 * Applying ideas/principles 
+
+### Nature of Program execution/ Flow of control
+
+* line by line
+* conditions
+* unit of work 
+
+### Results
+
+* Immediate
+* In the future
+
+### Modeling program execution based on results
+
+* Synchronous 
+* Asynchronous
+
+### Event Oriented Systems
+
+* Modeling real world more accurately
+* Platform
+* Thinking
+
+#### Keywords
+
+* Events
+* Events Handlers
+* Event Emitters
+* Event Source
